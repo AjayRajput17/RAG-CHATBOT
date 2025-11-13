@@ -8,7 +8,8 @@ from langchain.schema.output_parser import StrOutputParser
 # --- Configuration ---
 CHROMA_PATH = "chroma"
 EMBEDDING_MODEL = "nomic-embed-text"
-LLM_MODEL = "llama3:8b"
+# LLM_MODEL = "llama3:8b"
+LLM_MODEL = "phi3" 
 
 # --- Prompt Template ---
 PROMPT_TEMPLATE = """

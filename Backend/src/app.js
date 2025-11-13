@@ -1,6 +1,5 @@
 import express from "express";
 import cors from "cors";
-import userRoutes from "./routes/userRoutes.js";
 import chatroutes from "./routes/chatRoutes.js";
 
 const app = express();
@@ -15,7 +14,7 @@ app.use(cors({
 app.use(express.json());
 
 // Routes
-app.use("/api/users", userRoutes);
+
 app.use("/api/chatbot",chatroutes);
 
 export default app;

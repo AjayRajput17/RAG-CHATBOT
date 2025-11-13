@@ -15,3 +15,41 @@ Summary: The Supreme Court struck down clauses of the 42nd Amendment Act which g
 Case: Vishakha v. State of Rajasthan (1997)
 Principle: Guidelines against sexual harassment at the workplace.
 Summary: In the absence of any law to address sexual harassment at the workplace, the Supreme Court laid down a set of guidelines, known as the "Vishakha Guidelines," for employers to follow to ensure the safety and dignity of women at work. This was a significant step in judicial activism, where the judiciary filled a legislative vacuum to protect fundamental rights. These guidelines were later codified into the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
+
+Expanded Landmark Judgments of the Supreme Court of India
+
+Case: A.K. Gopalan vs. State of Madras (1950)
+Principle: Narrow interpretation of Article 21.
+Summary: The Supreme Court took a narrow view of fundamental rights, stating that "procedure established by law" under Article 21 meant any procedure laid down by a law enacted by the legislature, regardless of whether it was fair or not. It also held that fundamental rights were separate and not interconnected. This view was later overturned.
+
+Case: Golaknath vs. State of Punjab (1967)
+Principle: Parliament cannot amend Fundamental Rights.
+Summary: The Supreme Court ruled that Parliament had no power to take away or curtail any of the Fundamental Rights guaranteed by the Constitution. It stated that a constitutional amendment would also be considered a "law" under Article 13, and therefore could not violate fundamental rights. This decision was later overruled by the Kesavananda Bharati case.
+
+Case: Kesavananda Bharati vs. State of Kerala (1973)
+Principle: The Basic Structure Doctrine.
+Summary: This is arguably the most important judgment in Indian constitutional history. The Supreme Court held that while Parliament has the power to amend the Constitution (overruling Golaknath), it cannot alter its "basic structure." This includes principles like the supremacy of the Constitution, democracy, secularism, federalism, and the separation of powers. This judgment established a balance between parliamentary sovereignty and judicial review.
+
+Case: Maneka Gandhi vs. Union of India (1978)
+Principle: Expanded interpretation of Article 21 (Right to Life and Personal Liberty).
+Summary: The court overruled its earlier stance in the A.K. Gopalan case. It ruled that the 'procedure established by law' under Article 21 must be fair, just, and reasonable, not arbitrary. This judgment introduced the American concept of "procedural due process" into Indian law and significantly widened the scope of personal liberty to include many related rights like the right to travel abroad.
+
+Case: Minerva Mills vs. Union of India (1980)
+Principle: Harmony between Fundamental Rights and Directive Principles.
+Summary: The Supreme Court struck down parts of the 42nd Amendment Act which gave unlimited power to Parliament. It re-affirmed the Basic Structure Doctrine and held that the harmony and balance between Fundamental Rights and Directive Principles is an essential feature of the Constitution. Limited amending power of Parliament is also part of the basic structure.
+
+Case: Shah Bano Begum vs. Mohammad Ahmed Khan (1985)
+Principle: Application of maintenance laws to all citizens.
+Summary: The Supreme Court ruled that Section 125 of the Criminal Procedure Code, which deals with maintenance for wives, children, and parents, applies to all citizens irrespective of their religion. This led to a major political controversy and the passing of the Muslim Women (Protection of Rights on Divorce) Act, 1986. The case is a focal point in the debate on a Uniform Civil Code.
+
+Case: Indra Sawhney vs. Union of India (1992)
+Principle: The "creamy layer" concept in reservations.
+Summary: Also known as the Mandal Commission case, the Supreme Court upheld the implementation of reservations for Other Backward Classes (OBCs). However, it introduced the concept of the "creamy layer," stating that socially and economically advanced members of the OBCs should be excluded from reservation benefits. It also capped the total reservation limit at 50%.
+
+Case: Vishakha vs. State of Rajasthan (1997)
+Principle: Guidelines against sexual harassment at the workplace.
+Summary: In the absence of a specific law, the Supreme Court laid down a set of guidelines, known as the "Vishakha Guidelines," for employers to follow to prevent sexual harassment at the workplace. This was a significant act of judicial activism to protect women's fundamental rights under Articles 14, 19, and 21.
+
+Case: Justice K.S. Puttaswamy (Retd.) vs. Union of India (2017)
+Principle: Right to Privacy as a Fundamental Right.
+Summary: A nine-judge bench of the Supreme Court unanimously declared that the Right to Privacy is a fundamental right, protected as an intrinsic part of the Right to Life and Personal Liberty under Article 21 of the Constitution. This is a landmark judgment with wide-ranging implications for data protection and individual freedoms in the digital age.

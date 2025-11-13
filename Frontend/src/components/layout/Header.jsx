@@ -2,9 +2,9 @@ import React from 'react';
 import { Scale, BookOpen, Library, GraduationCap, Video, Newspaper, MessageCircle } from "lucide-react";
 
 const navigation = [
-  { name: "Learn", href: "/learn", icon: BookOpen },
+ // { name: "Learn", href: "/learn", icon: BookOpen },
   { name: "Library", href: "/library", icon: Library },
-  { name: "Quiz", href: "/quiz", icon: GraduationCap },
+ // { name: "Quiz", href: "/quiz", icon: GraduationCap },
   { name: "Videos", href: "/videos", icon: Video },
   { name: "News", href: "/news", icon: Newspaper },
   { name: "Chat", href: "/chat", icon: MessageCircle },
